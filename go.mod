@@ -1,4 +1,4 @@
-module git.sfera.inno.local/geo/go-logger
+module github.com/simpmeth/go-logger
 
 go 1.18
 
